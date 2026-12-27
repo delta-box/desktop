@@ -34,6 +34,7 @@ openshell-supervisor-control = { git = "https://github.com/ai-openshell/openshel
 openshell-container-runtime = { path = "crates/openshell-container-runtime" }
 openshell-driver-docker = { path = "crates/openshell-driver-docker" }
 openshell-driver-podman = { path = "crates/openshell-driver-podman" }
+openshell-driver-seatbelt = { path = "crates/openshell-driver-seatbelt" }
 openshell-driver-vm = { path = "crates/openshell-driver-vm" }
 
 tokio = { version = "1.53.3", features = ["full"] }
